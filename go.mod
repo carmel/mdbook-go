@@ -1,0 +1,10 @@
+module github.com/carmel/mdbook-go
+
+go 1.27
+
+require (
+	github.com/google/jsonschema-go v0.4.4
+	github.com/klauspost/compress v1.21.0
+	golang.org/x/net v0.65.0
+	gopkg.in/yaml.v3 v3.0.1
+)
